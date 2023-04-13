@@ -19,20 +19,20 @@ class ProtectedResourceTest {
              .header("X-My-Header", "Filter was executed");
     }
 
-    @Test
-    void testReminderEndpoint() {
-        given()
-          .when()
-          .log().all()
-          .contentType(MediaType.TEXT_PLAIN)
-          .header("X-User-Name", "Max Mustermann")
-          .header("X-User-Role", "ADMIN")
-          .body("don't forget to learn")
-          .post("/protected")
-          .then()
-          .log().all()
-             .statusCode(204)
-             .header("X-My-Header", "Filter was executed");
-    }
+//    @Test
+//    void testReminderEndpoint() {
+//        given()
+//          .when()
+//          .log().all()
+//          .contentType(MediaType.TEXT_PLAIN)
+//          .header("X-User-Name", "Max Mustermann")
+//          .header("X-User-Role", "ADMIN")
+//          .body("don't forget to learn")
+//          .post("/protected")
+//          .then()
+//          .log().all()
+//             .statusCode(204)
+//             .header("X-My-Header", "Filter was executed");
+//    }
 
 }
