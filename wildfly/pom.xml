@@ -6,7 +6,7 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>wildfly</artifactId>
     <packaging>war</packaging>
-    <name>Übung 1 - Wildfly Deployment</name>
+    <name>Aufgabe 3 - Wildfly Deployment</name>
 
     <parent>
         <groupId>de.berlin.htw</groupId>

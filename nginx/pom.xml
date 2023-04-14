@@ -6,7 +6,7 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>nginx</artifactId>
     <packaging>pom</packaging>
-    <name>Übung 1 - NGINX Deployment</name>
+    <name>Aufgabe 1 - NGINX Deployment</name>
 
     <parent>
         <groupId>de.berlin.htw</groupId>

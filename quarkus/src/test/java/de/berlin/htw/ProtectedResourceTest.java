@@ -13,26 +13,27 @@ class ProtectedResourceTest {
     @Test
     void testProtectedEndpoint() {
         given()
-          .when().get("/protected")
+          .when()
+          .get("/protected")
           .then()
              .statusCode(401)
              .header("X-My-Header", "Filter was executed");
     }
 
-//    @Test
-//    void testReminderEndpoint() {
-//        given()
-//          .when()
-//          .log().all()
-//          .contentType(MediaType.TEXT_PLAIN)
-//          .header("X-User-Name", "Max Mustermann")
-//          .header("X-User-Role", "ADMIN")
-//          .body("don't forget to learn")
-//          .post("/protected")
-//          .then()
-//          .log().all()
-//             .statusCode(204)
-//             .header("X-My-Header", "Filter was executed");
-//    }
+    @Test
+    void testReminderEndpoint() {
+        given()
+          .when()
+          .log().all()
+          .contentType(MediaType.TEXT_PLAIN)
+          .header("X-User-Name", "Max Mustermann")
+          .header("X-User-Role", "ADMIN")
+          .body("don't forget to learn")
+          .get("/protected")
+          .then()
+          .log().all()
+             .statusCode(403)
+             .header("X-My-Header", "Filter was executed");
+    }
 
 }

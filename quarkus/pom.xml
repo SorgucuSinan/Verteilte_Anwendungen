@@ -6,7 +6,7 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>quarkus</artifactId>
     <packaging>jar</packaging>
-    <name>Übung 1 - Quarkus Deployment</name>
+    <name>Aufgabe 2 - Quarkus Deployment</name>
 
     <parent>
         <groupId>de.berlin.htw</groupId>
