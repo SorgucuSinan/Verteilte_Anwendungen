@@ -41,7 +41,7 @@ The application can be packaged using:
 $mvn package
 ```
 It produces the `verteilte-anwendung.war` file in the `target/` directory.
-The application is now deployable using the deployment scanning.
+The application is now deployable using the deployment scanner.
 
 If you want to deploy your application, copy your deployment content by executing the following command:
 ```shell script
