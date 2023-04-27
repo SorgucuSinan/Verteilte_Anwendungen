@@ -4,8 +4,8 @@ Mögliche Punktzahl: 20 Punkte
 
 ## Deadlines
 
-- 1. Zug: 4.5.2023
-- 2. Zug: 2.5.2023
+- 1. Zug: 11.05.2023
+- 2. Zug: 09.05.2023
 
 ## Aufgabestellung
 Mit dieser Aufgabe erhalten Sie ein Multi-Module Maven Projekt,
