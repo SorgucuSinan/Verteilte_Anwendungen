@@ -15,7 +15,7 @@
     </parent>
 
     <properties>
-        <wildfly.version>27.0.1.Final</wildfly.version>
+        <wildfly.version>29.0.1.Final</wildfly.version>
     </properties>
 
     <dependencyManagement>
@@ -60,13 +60,13 @@
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-war-plugin</artifactId>
-                <version>3.3.2</version>
+                <version>3.4.0</version>
             </plugin>
             <plugin>
                 <!-- download and unpack wildfly distribution -->
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-dependency-plugin</artifactId>
-                <version>3.5.0</version>
+                <version>3.6.0</version>
                 <executions>
                     <execution>
                         <id>wildfly</id>

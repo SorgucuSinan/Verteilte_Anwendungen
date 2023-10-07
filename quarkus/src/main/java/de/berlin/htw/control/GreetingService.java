@@ -2,8 +2,8 @@ package de.berlin.htw.control;
 
 import java.security.Principal;
 
-import javax.enterprise.context.Dependent;
-import javax.ws.rs.NotAuthorizedException;
+import jakarta.enterprise.context.Dependent;
+import jakarta.ws.rs.NotAuthorizedException;
 
 /**
  * @author Alexander Stanik [stanik@htw-berlin.de]

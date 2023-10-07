@@ -3,7 +3,7 @@ package de.berlin.htw.control;
 import java.util.ArrayList;
 import java.util.List;
 
-import javax.enterprise.context.RequestScoped;
+import jakarta.enterprise.context.RequestScoped;
 
 import de.berlin.htw.boundary.dto.Order;
 import de.berlin.htw.boundary.dto.Orders;
