@@ -7,7 +7,7 @@ Mögliche Punktzahl: 20 Punkte
 - 1. Zug: 09.11.2023
 - 2. Zug: 07.11.2023
 
-## Aufgabestellung
+## Aufgabenstellung
 Mit dieser Aufgabe erhalten Sie ein Multi-Module Maven Projekt,
 welches aus drei Submodulen besteht:
 - **nginx** - Submodul für Aufgabe 1
@@ -18,7 +18,7 @@ Bevor Sie sich jedoch an die Bearbeitung der nachfolgenden Aufgaben machen,
 stellen Sie bitte sicher, dass Sie dieses Projekt ohne Fehler mittels Maven bauen können.
 
 ```shell script
-$mvn package
+$ mvn package
 ```
 
 1.  **(5P)** Schreiben Sie ein Dockerfile mit dem Sie das [offizielle Image des NGINX von Docker Hub](https://hub.docker.com/_/nginx) erweitern. Erstellen Sie eine individuelle HTML Seite, die die Matrikelnummern der Gruppenteilnehmer darstellt und die Namen der Gruppenmitglieder als Meta Tag „author“ ausliefert. Starten Sie einen Container mit ihrem eigenen Image mittels ``$ docker run -d -p 8080:80 verteilte-anwendungen-nginx`` und stellen Sie sicher, dass die erstellte HTML Datei unter [http://localhost:8080/verteilte-anwendungen/test.html](http://localhost:8080/verteilte-anwendungen/test.html) von dem Container richtig ausgeliefert wird.

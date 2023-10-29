@@ -38,14 +38,14 @@ For this we recommend [a Quick Tour of the Getting Started Guide](https://docs.w
 
 The application can be packaged using:
 ```shell script
-$mvn package
+$ mvn package
 ```
 It produces the `verteilte-anwendung.war` file in the `target/` directory.
 The application is now deployable using the deployment scanner.
 
 If you want to deploy your application, copy your deployment content by executing the following command:
 ```shell script
-$cp target/verteilte-anwendung.war target/wildfly-29.0.1.Final/standalone/deployments
+$ cp target/verteilte-anwendung.war target/wildfly-29.0.1.Final/standalone/deployments
 ```
 
 > **_NOTE:_**  The server’s management API is recommended for installing deployment content. File system based deployment scanning capabilities remain for developer convenience.
