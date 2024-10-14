@@ -11,19 +11,19 @@ https://www.wildfly.org/ .
 First, WildFly must be downloaded and is available as different deliverables
 at https://www.wildfly.org/downloads/ . 
 
-Next, we need to choose a location for WildFly to live. By default, WildFly will be extracted into wildfly-29.x.x.x (where 29.x.x.x matches the version you downloaded):
+Next, we need to choose a location for WildFly to live. By default, WildFly will be extracted into wildfly-33.x.x.x (where 33.x.x.x matches the version you downloaded):
 
 ```shell script
-unzip wildfly-29.x.x.x.zip
+unzip wildfly-33.x.x.x.zip
 ```
 
 Alternatively, you can use the version that is downloaded with the first
-maven build and is placed at `wildfly/target/wildfly-29.x.x.x/`.
+maven build and is placed at `wildfly/target/wildfly-33.x.x.x/`.
 
 Now, let’s start WildFly in standalone mode:
 
 ```shell script
-wildfly-29.x.x.x/bin/standalone.sh
+wildfly-33.x.x.x/bin/standalone.sh
 ```
 
 > **_NOTE:_**  If you want to stop WildFly, simply press Crtl-C whilst the terminal has focus.
@@ -34,7 +34,7 @@ That’s it, WildFly is installed and running! Visit http://localhost:8080/ to c
 ## Packaging and deploying the application
 
 The next thing to understand is the layout of the distribution and to explore the server directory structure, key configuration files, log files, user deployments and so on.
-For this we recommend [a Quick Tour of the Getting Started Guide](https://docs.wildfly.org/27/Getting_Started_Guide.html#wildfly---a-quick-tour). 
+For this we recommend [a Quick Tour of the Getting Started Guide](https://docs.wildfly.org/33/Getting_Started_Guide.html#wildfly---a-quick-tour). 
 
 The application can be packaged using:
 ```shell script
@@ -45,7 +45,7 @@ The application is now deployable using the deployment scanner.
 
 If you want to deploy your application, copy your deployment content by executing the following command:
 ```shell script
-$ cp target/verteilte-anwendung.war target/wildfly-29.0.1.Final/standalone/deployments
+$ cp target/verteilte-anwendung.war target/wildfly-33.0.2.Final/standalone/deployments
 ```
 
 > **_NOTE:_**  The server’s management API is recommended for installing deployment content. File system based deployment scanning capabilities remain for developer convenience.
