@@ -29,7 +29,7 @@ public class ProtectedResource {
     @Produces(MediaType.TEXT_PLAIN)
     public Response getSecretInformation(@Context final SecurityContext sec) {
         final String greeting = service.getGeeting(sec.getUserPrincipal());
-        if (sec.isSecure() && sec.isUserInRole("ADMIN")) {
+        if (sec.isUserInRole("ADMIN")) {
             return Response.ok(greeting + "you are accessing " + uri.getPath())
                 .build();
         } else {
