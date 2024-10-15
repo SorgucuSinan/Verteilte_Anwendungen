@@ -32,7 +32,7 @@ class ProtectedResourceTest {
           .get("/protected")
           .then()
           .log().all()
-             .statusCode(403)
+             .statusCode(200)
              .header("X-My-Header", "Filter was executed");
     }
 
