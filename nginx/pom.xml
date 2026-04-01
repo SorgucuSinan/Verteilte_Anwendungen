@@ -31,7 +31,9 @@
                                 <requireFilesExist>
                                     <files>
                                         <file>
-                                            ${project.basedir}/src/main/resources/test.html</file>
+                                            ${project.basedir}/Dockerfile</file>
+                                        <file>
+                                            ${project.basedir}/default.conf</file>
                                     </files>
                                 </requireFilesExist>
                             </rules>
