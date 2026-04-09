@@ -14,7 +14,6 @@
     <modules>
         <module>nginx</module>
         <module>quarkus</module>
-        <module>wildfly</module>
     </modules>
 
     <properties>
